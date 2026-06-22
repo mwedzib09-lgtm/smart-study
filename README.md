@@ -19,9 +19,24 @@ A simple static website prototype for Cambridge students to browse notes and use
 
 - Smart Study Plan: enter your exam date and topics, then generate a personalized day-by-day revision schedule.
 
+## Recommended GitHub setup
+
+Suggested repository name: `smart-study`
+
+Suggested repo description:
+> Smart Study is a Cambridge revision helper for IGCSE, AS, and A-Level students. It simplifies notes, creates easy explanations, and generates personalized study plans.
+
+Suggested topics:
+- Cambridge
+- IGCSE
+- A-Level
+- AS-Level
+- study-planner
+- notes
+
 ## Publish to GitHub Pages
 
-1. Create a new repository on GitHub.
+1. Create a new repository on GitHub with the name `smart-study`.
 2. In the site folder, add the remote:
 
    ```powershell

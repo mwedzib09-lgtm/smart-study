@@ -1,4 +1,4 @@
-# Cambridge Notes AI Study Hub
+# Smart Study
 
 A simple static website prototype for Cambridge students to browse notes and use an AI-powered study helper.
 

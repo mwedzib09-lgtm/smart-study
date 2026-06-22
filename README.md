@@ -1,6 +1,6 @@
 # Smart Study
 
-A simple static website prototype for Cambridge students to browse notes and use an AI-powered study helper.
+Smart Study is a Cambridge revision helper for IGCSE, AS, and A-Level students. Use it to simplify notes, create easier explanations, and build a personalized study plan for your exams.
 
 ## Open the site
 

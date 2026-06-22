@@ -34,6 +34,8 @@ Suggested topics:
 - study-planner
 - notes
 
+For launch messaging, see `LAUNCH.md`.
+
 ## Publish to GitHub Pages
 
 1. Create a new repository on GitHub with the name `smart-study`.

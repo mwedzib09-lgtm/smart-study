@@ -13,6 +13,7 @@
       <nav>
         <a href="#library">Library</a>
         <a href="#ai-helper">AI Helper</a>
+        <a href="#study-plan">Study Plan</a>
         <a href="#about">About</a>
       </nav>
     </div>
@@ -23,12 +24,12 @@
       <div class="container hero-grid">
         <div>
           <h1>Find Cambridge notes and make them easier to understand</h1>
-          <p>Browse notes for IGCSE, AS, and A-Level, then use the AI study helper to simplify, summarize, and learn faster.</p>
+          <p>Browse notes for IGCSE, AS, and A-Level, then use the AI study helper to simplify, summarize, and learn faster. Generate a smart study plan that keeps your revision focused and stress-free.</p>
           <a class="button" href="#library">Browse Notes</a>
         </div>
         <div class="hero-card">
           <h2>AI Study Helper</h2>
-          <p>Paste school notes and get a shorter, easy-to-read version for struggling students.</p>
+          <p>Paste school notes and get a shorter, easy-to-read version for struggling students. Then build a personalized plan for your exam day.</p>
         </div>
       </div>
     </section>
@@ -73,6 +74,32 @@
           </div>
           <label for="notes-output">AI result</label>
           <textarea id="notes-output" readonly placeholder="The AI helper will show a clearer version here."></textarea>
+        </div>
+      </div>
+    </section>
+
+    <section id="study-plan" class="section section-alt">
+      <div class="container">
+        <h2>Smart Study Plan</h2>
+        <p>Tell the site your exam date and topics, and generate a study schedule that keeps you focused and calm.</p>
+        <div class="plan-panel">
+          <label for="exam-date">Exam date</label>
+          <input id="exam-date" type="date">
+
+          <label for="topics-input">Topics to cover</label>
+          <textarea id="topics-input" placeholder="Enter the topics you need to study, one per line."></textarea>
+
+          <label for="plan-style">Plan style</label>
+          <select id="plan-style">
+            <option value="balanced">Balanced review</option>
+            <option value="quick">Quick cram</option>
+            <option value="deep">Deep understanding</option>
+          </select>
+
+          <button id="generate-plan-btn">Generate Study Plan</button>
+
+          <label for="plan-output">Your plan</label>
+          <textarea id="plan-output" readonly placeholder="Your personalized study plan will appear here."></textarea>
         </div>
       </div>
     </section>

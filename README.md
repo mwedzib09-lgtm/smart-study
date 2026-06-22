@@ -14,3 +14,23 @@ A simple static website prototype for Cambridge students to browse notes and use
 - `styles.css` — styling for the page
 - `script.js` — client-side AI helper logic
 - `README.md` — this file
+
+## New standout feature
+
+- Smart Study Plan: enter your exam date and topics, then generate a personalized day-by-day revision schedule.
+
+## Publish to GitHub Pages
+
+1. Create a new repository on GitHub.
+2. In the site folder, add the remote:
+
+   ```powershell
+   git remote add origin https://github.com/YOUR_USERNAME/YOUR_REPO.git
+   git push -u origin main
+   ```
+
+3. Open the repository on GitHub.
+4. Go to `Settings` > `Pages`.
+5. Choose `main` branch and `/ (root)` folder, then save.
+6. Your site will be available at `https://YOUR_USERNAME.github.io/YOUR_REPO/`.
+

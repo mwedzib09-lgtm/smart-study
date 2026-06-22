@@ -129,6 +129,25 @@ textarea {
   font-size: 1rem;
 }
 
+input,
+select {
+  width: 100%;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 0.95rem 1rem;
+  font: inherit;
+  background: #ffffff;
+}
+
+.plan-panel {
+  display: grid;
+  gap: 1rem;
+}
+
+#plan-output {
+  min-height: 220px;
+}
+
 .controls {
   display: flex;
   flex-wrap: wrap;

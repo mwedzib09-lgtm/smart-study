@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cambridge Notes AI Study Hub</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <div class="brand">Cambridge Notes AI</div>
+      <nav>
+        <a href="#library">Library</a>
+        <a href="#ai-helper">AI Helper</a>
+        <a href="#about">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <h1>Find Cambridge notes and make them easier to understand</h1>
+          <p>Browse notes for IGCSE, AS, and A-Level, then use the AI study helper to simplify, summarize, and learn faster.</p>
+          <a class="button" href="#library">Browse Notes</a>
+        </div>
+        <div class="hero-card">
+          <h2>AI Study Helper</h2>
+          <p>Paste school notes and get a shorter, easy-to-read version for struggling students.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="library" class="section">
+      <div class="container">
+        <h2>Notes Library</h2>
+        <p>Explore subjects, syllabus codes, and revision notes for Cambridge students.</p>
+        <div class="card-grid">
+          <article class="card">
+            <h3>IGCSE Biology</h3>
+            <p>Short notes, diagrams, and exam tips for Cambridge IGCSE Biology.</p>
+          </article>
+          <article class="card">
+            <h3>A-Level Maths</h3>
+            <p>Worked examples, formula summaries, and quick revision notes.</p>
+          </article>
+          <article class="card">
+            <h3>AS Chemistry</h3>
+            <p>Clear explanations of key topics for Cambridge AS Chemistry.</p>
+          </article>
+          <article class="card">
+            <h3>English Literature</h3>
+            <p>Character guides, theme summaries, and helpful exam quotes.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="ai-helper" class="section section-alt">
+      <div class="container">
+        <h2>AI Note Simplifier</h2>
+        <p>Paste your school notes below, then choose how you want them simplified.</p>
+        <div class="ai-panel">
+          <label for="notes-input">Your notes</label>
+          <textarea id="notes-input" placeholder="Paste your Cambridge notes here..."></textarea>
+          <div class="controls">
+            <button id="summarize-btn">Summarize</button>
+            <button id="simplify-btn">Simplify</button>
+            <button id="bullets-btn">Make Bullets</button>
+            <button id="clear-btn" class="secondary">Clear</button>
+          </div>
+          <label for="notes-output">AI result</label>
+          <textarea id="notes-output" readonly placeholder="The AI helper will show a clearer version here."></textarea>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container">
+        <h2>About This Site</h2>
+        <p>This simple site is a prototype designed to help Cambridge students access notes and use an AI-powered study assistant. It runs locally in your browser with no login required.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>Designed for Cambridge learners. Open <code>index.html</code> in your browser to use it.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
